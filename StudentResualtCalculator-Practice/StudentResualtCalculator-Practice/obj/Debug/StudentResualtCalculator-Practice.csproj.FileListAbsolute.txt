@@ -1,0 +1,32 @@
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.exe.config
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.exe
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.pdb
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.AssemblyReference.cache
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator_Practice.Form1.resources
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator_Practice.Properties.Resources.resources
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.GenerateResource.cache
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.CoreCompileInputs.cache
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.exe
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.pdb
+C:\Users\Eng Naima\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.exe.config
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.exe.config
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.exe
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.pdb
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.exe.config
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator_Practice.Form1.resources
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator_Practice.Properties.Resources.resources
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.exe
+C:\Users\hp\Desktop\C#-PRACTICE\C-1_Practice1\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.pdb
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.exe.config
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.exe
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\bin\Debug\StudentResualtCalculator-Practice.pdb
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.AssemblyReference.cache
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator_Practice.Form1.resources
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator_Practice.Properties.Resources.resources
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.GenerateResource.cache
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.csproj.CoreCompileInputs.cache
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.exe
+C:\Users\haaji\OneDrive\Documents\StudentResualtCalculator-Practice\StudentResualtCalculator-Practice\obj\Debug\StudentResualtCalculator-Practice.pdb
